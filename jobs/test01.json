@@ -1,0 +1,8 @@
+{
+ "defaults": {"w": 576, "h": 1024, "steps": 8},
+ "images": [
+  {"id": "giga01", "seed": 11, "prompt": "Wildlife documentary photograph, vertical frame. A Giganotosaurus, a huge bipedal theropod dinosaur 12 meters long, long low skull with many thin blade-like teeth, small three-fingered arms, thick muscular tail held straight behind it, rough grey-brown scaly skin with darker stripes, walking across a dry red-rock Patagonian floodplain at golden hour, dust in the air, low telephoto angle, shallow depth of field, ultra realistic, National Geographic, no text"},
+  {"id": "utah01", "seed": 12, "prompt": "Wildlife documentary photograph, vertical frame. A Utahraptor, a large feathered dromaeosaur dinosaur the size of a polar bear, covered in dark brown feathers with a pale belly, long feathered arms like folded wings, a huge curved sickle claw on the second toe of each foot, narrow toothed snout, crouching on red sandstone rocks in a Utah canyon at dawn, intense eye, realistic, telephoto lens, shallow depth of field, no text"},
+  {"id": "dunk01", "seed": 13, "prompt": "Underwater documentary photograph, vertical frame. A Dunkleosteus, a giant armored prehistoric fish 4 meters long, its head and front body covered in thick grey bony armor plates, no teeth but sharp self-sharpening bony blades at the front of its jaws, mouth wide open, shark-like tail, swimming toward the camera in murky blue-green Devonian ocean water, light rays from above, particles in the water, realistic, no text"}
+ ]
+}
