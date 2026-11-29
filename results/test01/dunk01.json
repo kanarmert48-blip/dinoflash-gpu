@@ -1,0 +1,13 @@
+{
+ "id": "dunk01",
+ "seconds": 413,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 13,
+  "id": "dunk01",
+  "prompt": "Underwater documentary photograph, vertical frame. A Dunkleosteus, a giant armored prehistoric fish 4 meters long, its head and front body covered in thick grey bony armor plates, no teeth but sharp self-sharpening bony blades at the front of its jaws, mouth wide open, shark-like tail, swimming toward the camera in murky blue-green Devonian ocean water, light rays from above, particles in the water, realistic, no text"
+ }
+}

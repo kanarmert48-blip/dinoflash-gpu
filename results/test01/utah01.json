@@ -1,0 +1,13 @@
+{
+ "id": "utah01",
+ "seconds": 753,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 12,
+  "id": "utah01",
+  "prompt": "Wildlife documentary photograph, vertical frame. A Utahraptor, a large feathered dromaeosaur dinosaur the size of a polar bear, covered in dark brown feathers with a pale belly, long feathered arms like folded wings, a huge curved sickle claw on the second toe of each foot, narrow toothed snout, crouching on red sandstone rocks in a Utah canyon at dawn, intense eye, realistic, telephoto lens, shallow depth of field, no text"
+ }
+}

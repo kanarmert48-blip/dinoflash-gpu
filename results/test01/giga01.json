@@ -1,0 +1,13 @@
+{
+ "id": "giga01",
+ "seconds": 1350,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 11,
+  "id": "giga01",
+  "prompt": "Wildlife documentary photograph, vertical frame. A Giganotosaurus, a huge bipedal theropod dinosaur 12 meters long, long low skull with many thin blade-like teeth, small three-fingered arms, thick muscular tail held straight behind it, rough grey-brown scaly skin with darker stripes, walking across a dry red-rock Patagonian floodplain at golden hour, dust in the air, low telephoto angle, shallow depth of field, ultra realistic, National Geographic, no text"
+ }
+}
