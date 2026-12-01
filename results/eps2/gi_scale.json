@@ -1,0 +1,13 @@
+{
+ "id": "gi_scale",
+ "seconds": 721,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 211,
+  "id": "gi_scale",
+  "prompt": "A Giganotosaurus standing beside a small olive 4x4 explorer truck for scale, the huge dinosaur towering over it, dry Argentine riverbed, overcast sky, cinematic wide shot, thin blade-like teeth, tiny arms. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

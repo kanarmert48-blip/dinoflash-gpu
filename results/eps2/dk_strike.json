@@ -1,0 +1,13 @@
+{
+ "id": "dk_strike",
+ "seconds": 675,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 216,
+  "id": "dk_strike",
+  "prompt": "A Dunkleosteus with a heavy armored bony head opening its toothless bone-bladed jaws wide to suck in a small fish, burst of bubbles, underwater action photograph, smooth bone armor, no teeth, dark sea. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton."
+ }
+}
