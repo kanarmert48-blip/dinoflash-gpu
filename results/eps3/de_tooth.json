@@ -1,0 +1,13 @@
+{
+ "id": "de_tooth",
+ "seconds": 1295,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 214,
+  "id": "de_tooth",
+  "prompt": "Close-up of a large dinosaur rib bone fragment with several deep round puncture holes made by crocodile teeth, resting on dark soil outdoors, macro, side light, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton."
+ }
+}
