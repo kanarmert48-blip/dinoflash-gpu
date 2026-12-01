@@ -1,0 +1,210 @@
+{
+ "defaults": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0
+ },
+ "images": [
+  {
+   "id": "gi_wide",
+   "prompt": "A Giganotosaurus, huge bipedal theropod 12 meters long, long low narrow skull, thin blade-like serrated teeth, tiny two-fingered arms, thick tail held level, grey-brown scaly hide with dark stripes, walking across a dry Patagonian floodplain at golden hour, dust rising, low wide angle. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 101
+  },
+  {
+   "id": "gi_head",
+   "prompt": "Extreme close-up of the head of a Giganotosaurus, long narrow skull with bony ridges above the eyes, rows of thin serrated blade-shaped teeth in a partly open mouth, amber eye, scaly textured skin, soft backlight, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 102
+  },
+  {
+   "id": "gi_scale",
+   "prompt": "A Giganotosaurus standing beside a small 4x4 explorer truck for scale, the dinosaur towering over it, dry riverbed in Argentina, overcast sky, cinematic wide shot. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 103
+  },
+  {
+   "id": "gi_teeth",
+   "prompt": "Macro close-up of a Giganotosaurus mouth with thin curved blade-like serrated teeth, saliva, scaly lips, dramatic side light, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 104
+  },
+  {
+   "id": "gi_herd",
+   "prompt": "Giganotosaurus watching from a distance a herd of huge long-necked sauropod dinosaurs crossing a dusty plain, conifer trees, hazy warm light, epic wide cinematic landscape. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 105
+  },
+  {
+   "id": "gi_hunt",
+   "prompt": "A Giganotosaurus stalking low through tall ferns and horsetails at dawn, mist, head down, eyes locked forward, moody cinematic light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 106
+  },
+  {
+   "id": "gi_land",
+   "prompt": "Cretaceous Patagonia landscape at sunrise, red badlands, river, conifers, no animals, misty, cinematic wide vertical landscape photograph. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 107
+  },
+  {
+   "id": "gi_duel",
+   "prompt": "A Giganotosaurus facing a Tyrannosaurus rex on a rocky plain, both roaring, tense standoff, dramatic stormy sky, cinematic, anatomically accurate. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 108
+  },
+  {
+   "id": "ut_wide",
+   "prompt": "A Utahraptor, large feathered dromaeosaur dinosaur 6 meters long, heavy build, feathers covering body and arms, long stiff feathered tail, big head with sharp teeth, standing in red desert canyon of Utah, golden light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 109
+  },
+  {
+   "id": "ut_claw",
+   "prompt": "Close-up of the foot of a Utahraptor with the huge curved sickle-shaped killing claw raised off the ground, scaly toes, red sand, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 110
+  },
+  {
+   "id": "ut_head",
+   "prompt": "Close-up portrait of a Utahraptor head, feathers around the neck, narrow snout full of small sharp teeth, intense yellow eye, soft light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 111
+  },
+  {
+   "id": "ut_scale",
+   "prompt": "A Utahraptor next to a large polar bear-sized body comparison, standing in a forest clearing, big feathered raptor, side view showing its size, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 112
+  },
+  {
+   "id": "ut_pack",
+   "prompt": "A pack of three feathered Utahraptors hunting together in a misty Early Cretaceous forest, one adult in front, two behind, dynamic, backlit. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 113
+  },
+  {
+   "id": "ut_dig",
+   "prompt": "Paleontologists excavating a huge block of red sandstone in the Utah desert, plaster jackets, tools, blue sky, documentary photo. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 114
+  },
+  {
+   "id": "ut_baby",
+   "prompt": "A baby Utahraptor with fluffy down feathers standing next to a large adult Utahraptor, family, soft forest light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 115
+  },
+  {
+   "id": "ut_land",
+   "prompt": "Early Cretaceous Utah river valley with ferns and conifers at sunset, no animals, cinematic wide vertical landscape photograph. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 116
+  },
+  {
+   "id": "ma_wide",
+   "prompt": "A Majungasaurus, a 7 meter theropod dinosaur with a short deep blunt skull and a single horn-like bump on the forehead, very short tiny arms, stocky body, mottled brown and cream skin, walking through a Madagascar river forest, humid light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 117
+  },
+  {
+   "id": "ma_head",
+   "prompt": "Close-up portrait of a Majungasaurus head, short broad blunt snout, rough bumpy skin, a small rounded horn on the forehead, small eye, partly open mouth with thick serrated teeth, moody light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 118
+  },
+  {
+   "id": "ma_arms",
+   "prompt": "Side view of a Majungasaurus showing its extremely tiny stubby forearms compared to its huge body, standing on a muddy riverbank, documentary photo. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 119
+  },
+  {
+   "id": "ma_teeth",
+   "prompt": "Close-up of the jaw of a Majungasaurus with several thick serrated teeth and one small replacement tooth growing in, wet lips, macro shot. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 120
+  },
+  {
+   "id": "ma_bones",
+   "prompt": "A fossil dinosaur bone covered in parallel bite grooves, close-up macro in a museum lab, dramatic lighting, tooth marks clearly visible. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 121
+  },
+  {
+   "id": "ma_cannibal",
+   "prompt": "Two Majungasaurus fighting violently over a carcass on a muddy riverbank, one biting the other, dramatic dusk light, anatomically accurate. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 122
+  },
+  {
+   "id": "ma_land",
+   "prompt": "Late Cretaceous Madagascar tropical floodplain with a slow river and cycad trees at dusk, fog, no animals, cinematic wide vertical landscape. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 123
+  },
+  {
+   "id": "ma_stalk",
+   "prompt": "A Majungasaurus emerging from dark vegetation at night, glowing eyes, eerie blue moonlight, horror-like cinematic atmosphere. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 124
+  },
+  {
+   "id": "de_wide",
+   "prompt": "A Deinosuchus, a giant prehistoric crocodilian 10 meters long, enormous broad snout, bumpy osteoderm armor along the back, lying in murky swamp water with only eyes and snout above the surface, a dinosaur on the shore, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 125
+  },
+  {
+   "id": "de_head",
+   "prompt": "Close-up of the head of a giant Deinosuchus rising from the water, huge broad skull with thick conical teeth, dripping water, ridged armored skin, amber eye, dramatic light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 126
+  },
+  {
+   "id": "de_ambush",
+   "prompt": "A Deinosuchus lunging out of a river at a duck-billed hadrosaur dinosaur drinking at the water's edge, explosion of water, cinematic action photograph. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 127
+  },
+  {
+   "id": "de_scale",
+   "prompt": "A Deinosuchus next to a small boat and a human diver for scale, huge crocodilian in shallow river, dramatic wide shot. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 128
+  },
+  {
+   "id": "de_jaws",
+   "prompt": "Macro of the open jaws of a giant crocodilian Deinosuchus showing thick conical teeth, wet textured mouth, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 129
+  },
+  {
+   "id": "de_bone",
+   "prompt": "A large dinosaur bone with deep round crocodile tooth puncture marks, close-up in a museum lab, dramatic side light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 130
+  },
+  {
+   "id": "de_land",
+   "prompt": "Late Cretaceous North American coastal swamp at dawn, brown river, cypress trees, mist, no animals, cinematic wide vertical landscape. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 131
+  },
+  {
+   "id": "de_water",
+   "prompt": "Underwater view of a giant Deinosuchus swimming overhead in murky green river water, light rays from the surface, silhouette, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 132
+  },
+  {
+   "id": "dk_wide",
+   "prompt": "A Dunkleosteus, a 4 meter armored placoderm fish, the front half of the body covered in thick smooth bony armor plates, heavy blunt armored head, no teeth, a pair of sharp bony shearing blade edges inside the jaw, long smooth scaleless tapering body, swimming in dark Devonian sea, underwater, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 133
+  },
+  {
+   "id": "dk_jaw",
+   "prompt": "Close-up of the open mouth of a Dunkleosteus, smooth bony armor-plated head, the mouth edges form two sharp pointed bone blades like shears, no real teeth, dark water, dramatic light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 134
+  },
+  {
+   "id": "dk_armor",
+   "prompt": "Close-up of the thick bone-plated armored head of a Dunkleosteus with big round eye socket protected by a bony ring, underwater, side view. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 135
+  },
+  {
+   "id": "dk_strike",
+   "prompt": "A Dunkleosteus snapping its huge jaws open to suck in a small prehistoric fish, burst of bubbles, underwater action photograph, armored head, dark sea. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 136
+  },
+  {
+   "id": "dk_scale",
+   "prompt": "A Dunkleosteus swimming beside a scuba diver for scale, huge armored fish about 4 meters long, murky blue water. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 137
+  },
+  {
+   "id": "dk_reef",
+   "prompt": "Devonian sea floor with early corals, sponges and primitive fish, blue light rays from the surface, no large animal, cinematic wide vertical underwater photograph. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 138
+  },
+  {
+   "id": "dk_dark",
+   "prompt": "A Dunkleosteus emerging from deep dark blue water, only the armored head lit, menacing, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 139
+  },
+  {
+   "id": "dk_school",
+   "prompt": "A school of small primitive armored fish fleeing in the open Devonian ocean, with a large Dunkleosteus silhouette in the background. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton.",
+   "seed": 140
+  }
+ ]
+}
