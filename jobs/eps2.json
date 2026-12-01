@@ -1,0 +1,40 @@
+{
+ "defaults": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0
+ },
+ "images": [
+  {
+   "id": "gi_scale",
+   "prompt": "A Giganotosaurus standing beside a small olive 4x4 explorer truck for scale, the huge dinosaur towering over it, dry Argentine riverbed, overcast sky, cinematic wide shot, thin blade-like teeth, tiny arms. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 211
+  },
+  {
+   "id": "ut_land",
+   "prompt": "Early Cretaceous Utah river valley with ferns and conifers at sunset, red sandstone cliffs, no animals, cinematic wide vertical landscape photograph. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 212
+  },
+  {
+   "id": "de_ambush",
+   "prompt": "A giant crocodilian Deinosuchus lunging out of a brown river at a duck-billed hadrosaur dinosaur drinking at the water's edge, huge splash of water, the hadrosaur rearing back, cinematic action photograph. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 213
+  },
+  {
+   "id": "de_tooth",
+   "prompt": "Close-up of a large dinosaur rib bone fragment with several deep round puncture holes made by crocodile teeth, resting on dark soil outdoors, macro, side light, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 214
+  },
+  {
+   "id": "dk_jaw",
+   "prompt": "Close-up of a Dunkleosteus head from the front, smooth armored plates of bone, a wide mouth whose edges are two sharp pointed smooth bone blades like shears, absolutely no teeth, no gums, smooth armor, dark Devonian water. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 215
+  },
+  {
+   "id": "dk_strike",
+   "prompt": "A Dunkleosteus with a heavy armored bony head opening its toothless bone-bladed jaws wide to suck in a small fish, burst of bubbles, underwater action photograph, smooth bone armor, no teeth, dark sea. Ultra realistic wildlife documentary photograph, vertical frame, full-bleed image filling the entire frame edge to edge, sharp focus, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 216
+  }
+ ]
+}
