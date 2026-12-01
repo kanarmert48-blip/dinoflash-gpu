@@ -1,0 +1,13 @@
+{
+ "id": "de_wide",
+ "seconds": 744,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 125,
+  "id": "de_wide",
+  "prompt": "A Deinosuchus, a giant prehistoric crocodilian 10 meters long, enormous broad snout, bumpy osteoderm armor along the back, lying in murky swamp water with only eyes and snout above the surface, a dinosaur on the shore, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

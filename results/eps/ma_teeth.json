@@ -1,0 +1,13 @@
+{
+ "id": "ma_teeth",
+ "seconds": 1309,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 120,
+  "id": "ma_teeth",
+  "prompt": "Close-up of the jaw of a Majungasaurus with several thick serrated teeth and one small replacement tooth growing in, wet lips, macro shot. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

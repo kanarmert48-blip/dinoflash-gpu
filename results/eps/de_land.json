@@ -1,0 +1,13 @@
+{
+ "id": "de_land",
+ "seconds": 672,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 131,
+  "id": "de_land",
+  "prompt": "Late Cretaceous North American coastal swamp at dawn, brown river, cypress trees, mist, no animals, cinematic wide vertical landscape. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

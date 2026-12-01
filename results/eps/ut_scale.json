@@ -1,0 +1,13 @@
+{
+ "id": "ut_scale",
+ "seconds": 1255,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 112,
+  "id": "ut_scale",
+  "prompt": "A Utahraptor next to a large polar bear-sized body comparison, standing in a forest clearing, big feathered raptor, side view showing its size, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

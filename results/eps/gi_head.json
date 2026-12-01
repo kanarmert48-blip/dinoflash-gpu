@@ -1,0 +1,13 @@
+{
+ "id": "gi_head",
+ "seconds": 420,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 102,
+  "id": "gi_head",
+  "prompt": "Extreme close-up of the head of a Giganotosaurus, long narrow skull with bony ridges above the eyes, rows of thin serrated blade-shaped teeth in a partly open mouth, amber eye, scaly textured skin, soft backlight, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

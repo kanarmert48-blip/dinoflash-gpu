@@ -1,0 +1,13 @@
+{
+ "id": "gi_scale",
+ "seconds": 1307,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 103,
+  "id": "gi_scale",
+  "prompt": "A Giganotosaurus standing beside a small 4x4 explorer truck for scale, the dinosaur towering over it, dry riverbed in Argentina, overcast sky, cinematic wide shot. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

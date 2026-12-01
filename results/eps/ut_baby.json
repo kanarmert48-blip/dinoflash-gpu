@@ -1,0 +1,13 @@
+{
+ "id": "ut_baby",
+ "seconds": 409,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 115,
+  "id": "ut_baby",
+  "prompt": "A baby Utahraptor with fluffy down feathers standing next to a large adult Utahraptor, family, soft forest light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

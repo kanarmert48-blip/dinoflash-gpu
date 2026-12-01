@@ -1,0 +1,13 @@
+{
+ "id": "ut_head",
+ "seconds": 721,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 111,
+  "id": "ut_head",
+  "prompt": "Close-up portrait of a Utahraptor head, feathers around the neck, narrow snout full of small sharp teeth, intense yellow eye, soft light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

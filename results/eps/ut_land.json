@@ -1,0 +1,13 @@
+{
+ "id": "ut_land",
+ "seconds": 783,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 116,
+  "id": "ut_land",
+  "prompt": "Early Cretaceous Utah river valley with ferns and conifers at sunset, no animals, cinematic wide vertical landscape photograph. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

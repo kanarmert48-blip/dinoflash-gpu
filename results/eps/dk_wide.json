@@ -1,0 +1,13 @@
+{
+ "id": "dk_wide",
+ "seconds": 652,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 133,
+  "id": "dk_wide",
+  "prompt": "A Dunkleosteus, a 4 meter armored placoderm fish, the front half of the body covered in thick smooth bony armor plates, heavy blunt armored head, no teeth, a pair of sharp bony shearing blade edges inside the jaw, long smooth scaleless tapering body, swimming in dark Devonian sea, underwater, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

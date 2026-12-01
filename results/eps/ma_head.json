@@ -1,0 +1,13 @@
+{
+ "id": "ma_head",
+ "seconds": 1303,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 118,
+  "id": "ma_head",
+  "prompt": "Close-up portrait of a Majungasaurus head, short broad blunt snout, rough bumpy skin, a small rounded horn on the forehead, small eye, partly open mouth with thick serrated teeth, moody light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

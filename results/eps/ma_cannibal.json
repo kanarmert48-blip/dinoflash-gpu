@@ -1,0 +1,13 @@
+{
+ "id": "ma_cannibal",
+ "seconds": 1289,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 122,
+  "id": "ma_cannibal",
+  "prompt": "Two Majungasaurus fighting violently over a carcass on a muddy riverbank, one biting the other, dramatic dusk light, anatomically accurate. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

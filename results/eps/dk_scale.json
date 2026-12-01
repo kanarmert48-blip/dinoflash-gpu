@@ -1,0 +1,13 @@
+{
+ "id": "dk_scale",
+ "seconds": 1305,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 137,
+  "id": "dk_scale",
+  "prompt": "A Dunkleosteus swimming beside a scuba diver for scale, huge armored fish about 4 meters long, murky blue water. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

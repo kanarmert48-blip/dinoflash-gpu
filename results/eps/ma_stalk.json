@@ -1,0 +1,13 @@
+{
+ "id": "ma_stalk",
+ "seconds": 731,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 124,
+  "id": "ma_stalk",
+  "prompt": "A Majungasaurus emerging from dark vegetation at night, glowing eyes, eerie blue moonlight, horror-like cinematic atmosphere. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

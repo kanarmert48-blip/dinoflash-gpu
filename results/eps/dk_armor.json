@@ -1,0 +1,13 @@
+{
+ "id": "dk_armor",
+ "seconds": 426,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 135,
+  "id": "dk_armor",
+  "prompt": "Close-up of the thick bone-plated armored head of a Dunkleosteus with big round eye socket protected by a bony ring, underwater, side view. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

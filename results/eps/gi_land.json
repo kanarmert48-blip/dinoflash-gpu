@@ -1,0 +1,13 @@
+{
+ "id": "gi_land",
+ "seconds": 427,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 107,
+  "id": "gi_land",
+  "prompt": "Cretaceous Patagonia landscape at sunrise, red badlands, river, conifers, no animals, misty, cinematic wide vertical landscape photograph. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

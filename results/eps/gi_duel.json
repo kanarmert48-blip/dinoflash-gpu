@@ -1,0 +1,13 @@
+{
+ "id": "gi_duel",
+ "seconds": 729,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 108,
+  "id": "gi_duel",
+  "prompt": "A Giganotosaurus facing a Tyrannosaurus rex on a rocky plain, both roaring, tense standoff, dramatic stormy sky, cinematic, anatomically accurate. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "ut_pack",
+ "seconds": 1326,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 113,
+  "id": "ut_pack",
+  "prompt": "A pack of three feathered Utahraptors hunting together in a misty Early Cretaceous forest, one adult in front, two behind, dynamic, backlit. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

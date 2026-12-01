@@ -1,0 +1,13 @@
+{
+ "id": "dk_reef",
+ "seconds": 837,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 138,
+  "id": "dk_reef",
+  "prompt": "Devonian sea floor with early corals, sponges and primitive fish, blue light rays from the surface, no large animal, cinematic wide vertical underwater photograph. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

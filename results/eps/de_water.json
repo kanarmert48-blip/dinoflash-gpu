@@ -1,0 +1,13 @@
+{
+ "id": "de_water",
+ "seconds": 416,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 132,
+  "id": "de_water",
+  "prompt": "Underwater view of a giant Deinosuchus swimming overhead in murky green river water, light rays from the surface, silhouette, cinematic. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

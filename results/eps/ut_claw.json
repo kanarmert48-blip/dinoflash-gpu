@@ -1,0 +1,13 @@
+{
+ "id": "ut_claw",
+ "seconds": 1288,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 110,
+  "id": "ut_claw",
+  "prompt": "Close-up of the foot of a Utahraptor with the huge curved sickle-shaped killing claw raised off the ground, scaly toes, red sand, shallow depth of field. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

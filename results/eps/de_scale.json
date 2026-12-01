@@ -1,0 +1,13 @@
+{
+ "id": "de_scale",
+ "seconds": 720,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 128,
+  "id": "de_scale",
+  "prompt": "A Deinosuchus next to a small boat and a human diver for scale, huge crocodilian in shallow river, dramatic wide shot. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}

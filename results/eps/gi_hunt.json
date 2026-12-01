@@ -1,0 +1,13 @@
+{
+ "id": "gi_hunt",
+ "seconds": 415,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 106,
+  "id": "gi_hunt",
+  "prompt": "A Giganotosaurus stalking low through tall ferns and horsetails at dawn, mist, head down, eyes locked forward, moody cinematic light. Ultra realistic wildlife documentary photograph, vertical frame, natural light, sharp focus, fine skin texture, National Geographic quality, no text, no watermark, no skeleton."
+ }
+}
