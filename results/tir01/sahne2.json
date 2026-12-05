@@ -1,0 +1,13 @@
+{
+ "id": "sahne2",
+ "seconds": 1358,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 102,
+  "id": "sahne2",
+  "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat of a truck looking straight ahead through a clean windshield, no dashboard visible. Two lanes side by side, each lane a queue of semi-trucks standing one behind another and stretching into the distance. The nearest vehicle is the rear of a white semi-trailer with red tail lights, close ahead in the center, with a blue curtain-sided trailer in the next lane slightly further ahead. Only heavy trucks on the road, nothing else. Soft daylight, natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+ }
+}

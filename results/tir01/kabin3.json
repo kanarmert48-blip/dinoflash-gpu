@@ -1,0 +1,13 @@
+{
+ "id": "kabin3",
+ "seconds": 1304,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 203,
+  "id": "kabin3",
+  "prompt": "Ultra realistic photograph, vertical frame, close view inside a truck cab: a black smartphone in portrait orientation held by a dashboard phone holder, screen switched off and completely black, centered in the frame. Behind it through the windshield, softly out of focus: a queue of semi-trucks one behind another on a highway, the rear of a white trailer ahead. Natural daylight, shallow depth of field, no text, no logos, no watermark"
+ }
+}

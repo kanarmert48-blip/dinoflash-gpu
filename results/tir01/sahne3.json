@@ -1,0 +1,13 @@
+{
+ "id": "sahne3",
+ "seconds": 394,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 103,
+  "id": "sahne3",
+  "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat of a truck looking straight ahead through a clean windshield, no dashboard visible. Very close ahead: the rear of a big grey box semi-trailer with red tail lights, rear doors and mudflaps. Behind and beyond it a long single-lane queue of semi-trucks one behind another near a border customs area, stretching into the distance in golden evening light. Only heavy trucks on the road, nothing else. Natural colors, shallow depth of field, no text, no logos, no watermark"
+ }
+}

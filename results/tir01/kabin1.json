@@ -1,0 +1,13 @@
+{
+ "id": "kabin1",
+ "seconds": 1331,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 201,
+  "id": "kabin1",
+  "prompt": "Ultra realistic photograph, vertical frame, inside the cab of a modern European semi-truck, seen from the driver's seat. A smartphone in portrait orientation is mounted in a phone holder on the dashboard at the center of the windshield, its screen switched off and completely black. Through the windshield: a single-lane queue of semi-trucks standing one behind another on a highway, the rear of a white trailer close ahead. The top of the steering wheel is visible at the bottom. Soft daylight, natural colors, shallow depth of field, no text, no logos, no watermark"
+ }
+}

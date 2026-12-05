@@ -1,0 +1,13 @@
+{
+ "id": "sahne1",
+ "seconds": 1321,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 101,
+  "id": "sahne1",
+  "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat of a truck looking straight ahead through a clean windshield, no dashboard visible. Very close ahead, filling the center of the frame: the flat rear doors of a large white semi-trailer with two red tail lights and black mudflaps. Beyond it a single-lane queue of semi-trucks standing one behind another on a straight highway, stretching into the distance. Only heavy trucks on the road, nothing else. Overcast daylight, natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+ }
+}

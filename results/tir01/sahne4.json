@@ -1,0 +1,13 @@
+{
+ "id": "sahne4",
+ "seconds": 1365,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 104,
+  "id": "sahne4",
+  "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat of a truck looking straight ahead through a clean windshield at dusk, no dashboard visible. Very close ahead: the rear of a large white semi-trailer lit by its red tail lights and brake lights. Beyond it a long queue of semi-trucks standing one behind another in two lanes side by side, their red tail lights glowing in the blue evening light. Only heavy trucks on the road, nothing else. Natural colors, shallow depth of field, no text, no logos, no watermark"
+ }
+}
