@@ -1,0 +1,59 @@
+{
+ "defaults": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8
+ },
+ "images": [
+  {
+   "id": "hook_511",
+   "seed": 511,
+   "prompt": "Ultra realistic aerial drone photograph, vertical frame, taken from above and behind a very long single-file queue of semi-trucks waiting on a straight two-lane country road at dusk, blue hour, leading to a border checkpoint far away. We see the trailer roofs and the rear ends of the trucks, red tail lights glowing, the queue stretches to the horizon. Only heavy trucks, no cars. Dark fields on both sides. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "hook_512",
+   "seed": 512,
+   "prompt": "Ultra realistic aerial drone photograph, vertical frame, taken from above and behind a very long single-file queue of semi-trucks waiting on a straight two-lane country road at dusk, blue hour, leading to a border checkpoint far away. We see the trailer roofs and the rear ends of the trucks, red tail lights glowing, the queue stretches to the horizon. Only heavy trucks, no cars. Dark fields on both sides. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "pov_521",
+   "seed": 521,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour, dark dashboard and the lower edge of the windshield in the foreground. Close ahead on the same lane: the rear doors of a white semi-trailer with glowing red tail lights. Beyond it a single-file queue of semi-trailers on a straight road stretching into the distance. Empty opposite lane. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "pov_522",
+   "seed": 522,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour, dark dashboard and the lower edge of the windshield in the foreground. Close ahead on the same lane: the rear doors of a white semi-trailer with glowing red tail lights. Beyond it a single-file queue of semi-trailers on a straight road stretching into the distance. Empty opposite lane. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "gap_531",
+   "seed": 531,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour, dark dashboard at the bottom. The lane directly ahead is completely empty: a long gap of empty asphalt with white lane markings, and far away in the distance a single-file queue of semi-trailers with small red tail lights. Single road, no vehicles beside us. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "gap_532",
+   "seed": 532,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour, dark dashboard at the bottom. The lane directly ahead is completely empty: a long gap of empty asphalt with white lane markings, and far away in the distance a single-file queue of semi-trailers with small red tail lights. Single road, no vehicles beside us. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "hero_541",
+   "seed": 541,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour. A modern smartphone stands upright in a black phone holder mounted on the center of the dashboard, facing the camera; the entire phone screen is a flat, solid, bright chroma key green color with nothing displayed on it. Through the windshield behind the phone: close ahead the rear doors of a white semi-trailer with glowing red tail lights, and a single-file queue of semi-trailers further ahead. Dark dashboard in the foreground. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "hero_542",
+   "seed": 542,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour. A modern smartphone stands upright in a black phone holder mounted on the center of the dashboard, facing the camera; the entire phone screen is a flat, solid, bright chroma key green color with nothing displayed on it. Through the windshield behind the phone: close ahead the rear doors of a white semi-trailer with glowing red tail lights, and a single-file queue of semi-trailers further ahead. Dark dashboard in the foreground. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "hero_543",
+   "seed": 543,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour. A modern smartphone stands upright in a black phone holder mounted on the center of the dashboard, facing the camera; the entire phone screen is a flat, solid, bright chroma key green color with nothing displayed on it. Through the windshield behind the phone: close ahead the rear doors of a white semi-trailer with glowing red tail lights, and a single-file queue of semi-trailers further ahead. Dark dashboard in the foreground. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  },
+  {
+   "id": "hero_544",
+   "seed": 544,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour. A modern smartphone stands upright in a black phone holder mounted on the center of the dashboard, facing the camera; the entire phone screen is a flat, solid, bright chroma key green color with nothing displayed on it. Through the windshield behind the phone: close ahead the rear doors of a white semi-trailer with glowing red tail lights, and a single-file queue of semi-trailers further ahead. Dark dashboard in the foreground. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+  }
+ ]
+}
