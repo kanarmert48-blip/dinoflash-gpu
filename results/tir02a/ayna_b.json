@@ -1,0 +1,13 @@
+{
+ "id": "ayna_b",
+ "seconds": 718,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 402,
+  "id": "ayna_b",
+  "prompt": "Ultra realistic photograph, vertical frame, view from the driver's window of a semi-truck at dusk toward its big side mirror. The mirror shows a long line of semi-trucks behind with bright white headlights glaring, light flares. Mirror housing in focus, highway in the background blurred, blue hour sky. Natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "acik_b",
+ "seconds": 420,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 302,
+  "id": "acik_b",
+  "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat of a truck looking straight ahead through the windshield at dusk, blue hour, dark dashboard edge at the bottom. The lane directly ahead is completely empty: a long gap of empty asphalt with white lane markings, and far away in the distance a queue of semi-trucks with small glowing red tail lights. A row of standing white semi-trailers with red lights in the lane on the right. Only heavy trucks, nothing else. Natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+ }
+}
