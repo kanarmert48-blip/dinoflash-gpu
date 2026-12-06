@@ -1,0 +1,13 @@
+{
+ "id": "hook_511",
+ "seconds": 1373,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 511,
+  "id": "hook_511",
+  "prompt": "Ultra realistic aerial drone photograph, vertical frame, taken from above and behind a very long single-file queue of semi-trucks waiting on a straight two-lane country road at dusk, blue hour, leading to a border checkpoint far away. We see the trailer roofs and the rear ends of the trucks, red tail lights glowing, the queue stretches to the horizon. Only heavy trucks, no cars. Dark fields on both sides. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "hero_544",
+ "seconds": 755,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 544,
+  "id": "hero_544",
+  "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour. A modern smartphone stands upright in a black phone holder mounted on the center of the dashboard, facing the camera; the entire phone screen is a flat, solid, bright chroma key green color with nothing displayed on it. Through the windshield behind the phone: close ahead the rear doors of a white semi-trailer with glowing red tail lights, and a single-file queue of semi-trailers further ahead. Dark dashboard in the foreground. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+ }
+}

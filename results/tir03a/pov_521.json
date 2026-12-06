@@ -1,0 +1,13 @@
+{
+ "id": "pov_521",
+ "seconds": 1381,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 521,
+  "id": "pov_521",
+  "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat inside a truck cab at dusk, blue hour, dark dashboard and the lower edge of the windshield in the foreground. Close ahead on the same lane: the rear doors of a white semi-trailer with glowing red tail lights. Beyond it a single-file queue of semi-trailers on a straight road stretching into the distance. Empty opposite lane. All trucks face away from the camera: we only see the rear doors of the trailers and their glowing red tail lights. No oncoming vehicles, no truck fronts, no headlights facing the camera. Natural colors, slight haze, realistic photo, no text, no logos, no watermark."
+ }
+}
