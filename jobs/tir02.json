@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8
+ },
+ "images": [
+  {
+   "id": "acik_a",
+   "seed": 301,
+   "init": "https://raw.githubusercontent.com/kanarmert48-blip/dinoflash-gpu/results/results/tir01/sahne4.png",
+   "strength": 0.72,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat of a truck looking straight ahead through the windshield at dusk, blue hour, dashboard edge at the bottom. The lane directly ahead is completely empty: a long gap of empty asphalt with white lane markings, and far away in the distance the queue of semi-trucks with glowing red tail lights has moved on. Parked white semi-trailers with red lights stand in the lanes on the left and right. Natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+  },
+  {
+   "id": "acik_b",
+   "seed": 302,
+   "prompt": "Ultra realistic photograph, vertical frame, taken from the driver's seat of a truck looking straight ahead through the windshield at dusk, blue hour, dark dashboard edge at the bottom. The lane directly ahead is completely empty: a long gap of empty asphalt with white lane markings, and far away in the distance a queue of semi-trucks with small glowing red tail lights. A row of standing white semi-trailers with red lights in the lane on the right. Only heavy trucks, nothing else. Natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+  },
+  {
+   "id": "ayna_a",
+   "seed": 401,
+   "prompt": "Ultra realistic photograph, vertical frame, close-up of the large rear-view side mirror of a semi-truck at dusk, blue hour. In the mirror reflection: a queue of semi-trucks waiting behind, their bright headlights switched on and glaring. The black mirror housing and its metal bracket, the truck door below, background softly blurred. Natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+  },
+  {
+   "id": "ayna_b",
+   "seed": 402,
+   "prompt": "Ultra realistic photograph, vertical frame, view from the driver's window of a semi-truck at dusk toward its big side mirror. The mirror shows a long line of semi-trucks behind with bright white headlights glaring, light flares. Mirror housing in focus, highway in the background blurred, blue hour sky. Natural colors, slight haze, shallow depth of field, no text, no logos, no watermark"
+  }
+ ]
+}
