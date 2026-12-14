@@ -1,0 +1,285 @@
+{
+ "defaults": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0
+ },
+ "images": [
+  {
+   "id": "trex_roar",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, roaring with its mouth wide open under a dark stormy sky, low angle, dramatic lightning light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 301
+  },
+  {
+   "id": "giga_plain",
+   "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide, walking across a dry plain at golden hour with dust rising, side view. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 302
+  },
+  {
+   "id": "spino_river",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail, wading through a shallow river at dawn, mist, side view. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 303
+  },
+  {
+   "id": "arena_empty",
+   "prompt": "A vast rocky valley arena at dusk, a flat clearing between a river and cliffs, stormy orange sky, no animals, epic empty stage, cinematic landscape. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 304
+  },
+  {
+   "id": "giga_wide",
+   "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide, full body wide shot walking through Patagonian red badlands with conifers at sunset, long shadows. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 305
+  },
+  {
+   "id": "giga_land",
+   "prompt": "Patagonian red badlands with conifers at sunrise, a winding river, mist, no animals, cinematic landscape photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 306
+  },
+  {
+   "id": "giga_run",
+   "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide running fast across a dusty plain, dust clouds, motion, low angle. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 307
+  },
+  {
+   "id": "giga_head",
+   "prompt": "Close-up portrait of the head of a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide, amber eye, scaly skin, soft side light, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 308
+  },
+  {
+   "id": "giga_teeth",
+   "prompt": "Close-up of the open mouth of a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide showing rows of thin serrated blade-like teeth, wet lips, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 309
+  },
+  {
+   "id": "giga_teeth2",
+   "prompt": "Macro of thin curved serrated blade-like teeth of a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide, side light, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 310
+  },
+  {
+   "id": "giga_herd",
+   "prompt": "A herd of giant long-necked titanosaur sauropod dinosaurs crossing a dusty plain in Patagonian red badlands with conifers, hazy warm light, epic wide shot. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 311
+  },
+  {
+   "id": "giga_stalk",
+   "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide stalking low through tall ferns toward a distant herd of long-necked sauropods, dawn mist, moody light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 312
+  },
+  {
+   "id": "giga_attack",
+   "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide biting the flank of a huge long-necked titanosaur sauropod, dust and motion, dramatic dusk light, anatomically accurate. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 313
+  },
+  {
+   "id": "giga_eye",
+   "prompt": "Extreme close-up of the eye and scaly skin of a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide, amber eye, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 314
+  },
+  {
+   "id": "dig",
+   "prompt": "Paleontologists in hats carefully excavating a large fossil bone in a Patagonian red badlands desert, brushes and plaster jackets, blue sky, documentary photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 315
+  },
+  {
+   "id": "trex_land",
+   "prompt": "swampy Late Cretaceous forest with ferns, overcast sky, a slow brown river, late afternoon fog, no animals, cinematic landscape photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 316
+  },
+  {
+   "id": "trex_wide",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, full body wide shot walking through swampy Late Cretaceous forest with ferns, overcast sky, low angle, moody light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 317
+  },
+  {
+   "id": "trex_walk",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, side view walking on a muddy riverbank, heavy steps, humid light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 318
+  },
+  {
+   "id": "trex_stalk",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin emerging from dense ferns in swampy Late Cretaceous forest with ferns, overcast sky, head low, eyes locked forward, atmospheric mist. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 319
+  },
+  {
+   "id": "trex_head",
+   "prompt": "Close-up portrait of the head of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, rough scaly skin, amber eye, partly open mouth, soft light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 320
+  },
+  {
+   "id": "trex_teeth",
+   "prompt": "Close-up of the open jaws of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin showing thick conical teeth, saliva, dramatic side light, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 321
+  },
+  {
+   "id": "trex_teeth2",
+   "prompt": "Macro of thick banana-sized teeth in the jaws of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, wet gums, dramatic light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 322
+  },
+  {
+   "id": "trex_bone",
+   "prompt": "A large dinosaur bone fragment with deep crushing bite damage lying in dark soil, macro, dramatic side light, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 323
+  },
+  {
+   "id": "trex_eyes",
+   "prompt": "Front view close-up of the face of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin showing both forward-facing eyes, intense stare, soft light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 324
+  },
+  {
+   "id": "trex_nose",
+   "prompt": "Close-up of the nostrils and snout of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, rough skin, mist, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 325
+  },
+  {
+   "id": "trex_eyes2",
+   "prompt": "Extreme close-up of the amber eye of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, scaly eyelid, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 326
+  },
+  {
+   "id": "trex_nose2",
+   "prompt": "Side close-up of the snout of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin sniffing the air, nostrils flared, misty forest background. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 327
+  },
+  {
+   "id": "trex_scar",
+   "prompt": "Close-up of the head of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin with healed scars on the jaw and snout, rough weathered skin, dramatic light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 328
+  },
+  {
+   "id": "trex_tric",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin facing a Triceratops with three horns and a big bony frill, standoff in swampy Late Cretaceous forest with ferns, overcast sky, tense, anatomically accurate. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 329
+  },
+  {
+   "id": "trex_roar2",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin roaring over a fallen prey in swampy Late Cretaceous forest with ferns, overcast sky, dramatic backlight. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 330
+  },
+  {
+   "id": "spino_land",
+   "prompt": "Moroccan river with mangroves and muddy banks at sunrise, orange sky reflecting on water, no animals, cinematic landscape photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 331
+  },
+  {
+   "id": "spino_wide",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail, full body wide shot standing at the edge of a Moroccan river at golden hour. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 332
+  },
+  {
+   "id": "spino_head",
+   "prompt": "Close-up portrait of the head of a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail, long narrow crocodile-like snout, small crest, amber eye, soft light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 333
+  },
+  {
+   "id": "spino_sail",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail seen from the side showing the tall orange and brown skin-covered sail on its back catching sunset light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 334
+  },
+  {
+   "id": "spino_sun",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail standing on a muddy shoreline at sunrise, silhouette and rim light, mist. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 335
+  },
+  {
+   "id": "spino_snout",
+   "prompt": "Close-up of the long narrow crocodile-like snout of a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail, nostrils far back on the skull, wet skin. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 336
+  },
+  {
+   "id": "spino_teeth",
+   "prompt": "Macro of the conical fish-catching teeth in the narrow jaws of a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail, shallow depth of field, wet. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 337
+  },
+  {
+   "id": "spino_tail",
+   "prompt": "Rear three-quarter view of a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail in water showing its tall paddle-shaped tail, river background. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 338
+  },
+  {
+   "id": "spino_swim",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail swimming in a murky green river with only its back sail and head above water, underwater half-view, light rays. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 339
+  },
+  {
+   "id": "spino_wade",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail wading in shallow water leaning forward to snatch a fish, splash, golden light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 340
+  },
+  {
+   "id": "spino_fish",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail holding a large fish in its jaws at the river edge, water dripping, dramatic light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 341
+  },
+  {
+   "id": "spino_morocco",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail walking along a sandy riverbank with dunes behind, golden hour, side view. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 342
+  },
+  {
+   "id": "spino_walk",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail walking awkwardly on dry land with short hind legs, body leaning forward, dusty ground, side view. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 343
+  },
+  {
+   "id": "f_giga_trex",
+   "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide and a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin facing each other in a tense standoff on a rocky plain, both roaring, stormy sky, cinematic wide shot. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 344
+  },
+  {
+   "id": "f_standoff",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin and a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide circling each other, low angle, dust, dramatic dusk light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 345
+  },
+  {
+   "id": "f_giga_charge",
+   "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide charging forward with its mouth open, dust clouds, motion blur, dramatic light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 346
+  },
+  {
+   "id": "f_trex_bite",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin lunging to bite a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide on the neck, clashing, dust and motion, dramatic stormy light, anatomically accurate. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 347
+  },
+  {
+   "id": "f_trex_win",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin standing over the ground in victory with its head raised and roaring, stormy sunset sky. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 348
+  },
+  {
+   "id": "f_spino_trex",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail and a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin facing each other on a muddy riverbank, tense standoff, cinematic wide shot. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 349
+  },
+  {
+   "id": "f_spino_land",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail backing away awkwardly on land from a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, dust, dramatic light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 350
+  },
+  {
+   "id": "f_spino_teeth",
+   "prompt": "Close-up of the conical teeth and narrow jaws of a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail contrasted with the thick teeth of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin in the background, dramatic light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 351
+  },
+  {
+   "id": "f_river_spino",
+   "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail lunging out of a deep river toward a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin on the bank, huge water splash, dramatic action photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 352
+  },
+  {
+   "id": "f_water_edge",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin standing at the edge of a deep dark river, hesitating, while a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail lurks in the water with only eyes and sail visible, tense, moody light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 353
+  },
+  {
+   "id": "f_arena_dusk",
+   "prompt": "A wide empty rocky valley at dusk with a river and a plain, fiery orange and purple sky, no animals, epic cinematic landscape. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 354
+  },
+  {
+   "id": "f_final_three",
+   "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide and a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail standing together in a line facing the camera across a wide valley at dusk, epic composition, anatomically accurate. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton.",
+   "seed": 355
+  }
+ ]
+}
