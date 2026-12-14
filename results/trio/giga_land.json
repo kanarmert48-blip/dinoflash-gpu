@@ -1,0 +1,13 @@
+{
+ "id": "giga_land",
+ "seconds": 655,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 306,
+  "id": "giga_land",
+  "prompt": "Patagonian red badlands with conifers at sunrise, a winding river, mist, no animals, cinematic landscape photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

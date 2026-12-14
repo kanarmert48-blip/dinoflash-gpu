@@ -1,0 +1,13 @@
+{
+ "id": "spino_swim",
+ "seconds": 661,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 339,
+  "id": "spino_swim",
+  "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail swimming in a murky green river with only its back sail and head above water, underwater half-view, light rays. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

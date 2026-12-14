@@ -1,0 +1,13 @@
+{
+ "id": "giga_teeth",
+ "seconds": 482,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 309,
+  "id": "giga_teeth",
+  "prompt": "Close-up of the open mouth of a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide showing rows of thin serrated blade-like teeth, wet lips, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

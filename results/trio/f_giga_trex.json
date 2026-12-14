@@ -1,0 +1,13 @@
+{
+ "id": "f_giga_trex",
+ "seconds": 716,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 344,
+  "id": "f_giga_trex",
+  "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide and a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin facing each other in a tense standoff on a rocky plain, both roaring, stormy sky, cinematic wide shot. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

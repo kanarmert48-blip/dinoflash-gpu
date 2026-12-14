@@ -1,0 +1,13 @@
+{
+ "id": "giga_plain",
+ "seconds": 750,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 302,
+  "id": "giga_plain",
+  "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide, walking across a dry plain at golden hour with dust rising, side view. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

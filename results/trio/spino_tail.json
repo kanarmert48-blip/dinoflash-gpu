@@ -1,0 +1,13 @@
+{
+ "id": "spino_tail",
+ "seconds": 822,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 338,
+  "id": "spino_tail",
+  "prompt": "Rear three-quarter view of a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail in water showing its tall paddle-shaped tail, river background. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

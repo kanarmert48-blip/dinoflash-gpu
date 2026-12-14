@@ -1,0 +1,13 @@
+{
+ "id": "f_spino_trex",
+ "seconds": 708,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 349,
+  "id": "f_spino_trex",
+  "prompt": "a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail and a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin facing each other on a muddy riverbank, tense standoff, cinematic wide shot. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

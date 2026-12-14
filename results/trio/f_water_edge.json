@@ -1,0 +1,13 @@
+{
+ "id": "f_water_edge",
+ "seconds": 1348,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 353,
+  "id": "f_water_edge",
+  "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin standing at the edge of a deep dark river, hesitating, while a Spinosaurus with a long narrow crocodile-like snout full of conical teeth, small crest on the head, tall skin-covered sail on its back, short hind legs, long paddle-shaped tail, strong forelimbs with big claws, mottled brown and orange sail lurks in the water with only eyes and sail visible, tense, moody light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

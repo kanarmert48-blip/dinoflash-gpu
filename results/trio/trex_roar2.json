@@ -1,0 +1,13 @@
+{
+ "id": "trex_roar2",
+ "seconds": 1374,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 330,
+  "id": "trex_roar2",
+  "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin roaring over a fallen prey in swampy Late Cretaceous forest with ferns, overcast sky, dramatic backlight. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

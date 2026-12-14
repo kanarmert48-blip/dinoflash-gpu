@@ -1,0 +1,13 @@
+{
+ "id": "arena_empty",
+ "seconds": 1364,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 304,
+  "id": "arena_empty",
+  "prompt": "A vast rocky valley arena at dusk, a flat clearing between a river and cliffs, stormy orange sky, no animals, epic empty stage, cinematic landscape. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

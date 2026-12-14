@@ -1,0 +1,13 @@
+{
+ "id": "giga_run",
+ "seconds": 1349,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 307,
+  "id": "giga_run",
+  "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide running fast across a dusty plain, dust clouds, motion, low angle. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

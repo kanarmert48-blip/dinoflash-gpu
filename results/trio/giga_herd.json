@@ -1,0 +1,13 @@
+{
+ "id": "giga_herd",
+ "seconds": 1318,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 311,
+  "id": "giga_herd",
+  "prompt": "A herd of giant long-necked titanosaur sauropod dinosaurs crossing a dusty plain in Patagonian red badlands with conifers, hazy warm light, epic wide shot. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

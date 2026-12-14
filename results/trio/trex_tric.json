@@ -1,0 +1,13 @@
+{
+ "id": "trex_tric",
+ "seconds": 689,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 329,
+  "id": "trex_tric",
+  "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin facing a Triceratops with three horns and a big bony frill, standoff in swampy Late Cretaceous forest with ferns, overcast sky, tense, anatomically accurate. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

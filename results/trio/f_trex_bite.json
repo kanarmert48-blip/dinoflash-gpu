@@ -1,0 +1,13 @@
+{
+ "id": "f_trex_bite",
+ "seconds": 434,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 347,
+  "id": "f_trex_bite",
+  "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin lunging to bite a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide on the neck, clashing, dust and motion, dramatic stormy light, anatomically accurate. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

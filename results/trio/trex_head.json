@@ -1,0 +1,13 @@
+{
+ "id": "trex_head",
+ "seconds": 758,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 320,
+  "id": "trex_head",
+  "prompt": "Close-up portrait of the head of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, rough scaly skin, amber eye, partly open mouth, soft light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

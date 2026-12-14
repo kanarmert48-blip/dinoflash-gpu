@@ -1,0 +1,13 @@
+{
+ "id": "f_arena_dusk",
+ "seconds": 773,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 354,
+  "id": "f_arena_dusk",
+  "prompt": "A wide empty rocky valley at dusk with a river and a plain, fiery orange and purple sky, no animals, epic cinematic landscape. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

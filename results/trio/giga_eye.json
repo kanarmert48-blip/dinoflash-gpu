@@ -1,0 +1,13 @@
+{
+ "id": "giga_eye",
+ "seconds": 743,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 314,
+  "id": "giga_eye",
+  "prompt": "Extreme close-up of the eye and scaly skin of a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide, amber eye, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

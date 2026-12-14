@@ -1,0 +1,13 @@
+{
+ "id": "trex_stalk",
+ "seconds": 1422,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 319,
+  "id": "trex_stalk",
+  "prompt": "a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin emerging from dense ferns in swampy Late Cretaceous forest with ferns, overcast sky, head low, eyes locked forward, atmospheric mist. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

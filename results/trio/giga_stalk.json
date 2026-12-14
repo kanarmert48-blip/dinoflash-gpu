@@ -1,0 +1,13 @@
+{
+ "id": "giga_stalk",
+ "seconds": 845,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 312,
+  "id": "giga_stalk",
+  "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide stalking low through tall ferns toward a distant herd of long-necked sauropods, dawn mist, moody light. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

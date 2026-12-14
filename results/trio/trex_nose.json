@@ -1,0 +1,13 @@
+{
+ "id": "trex_nose",
+ "seconds": 746,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 325,
+  "id": "trex_nose",
+  "prompt": "Close-up of the nostrils and snout of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin, rough skin, mist, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

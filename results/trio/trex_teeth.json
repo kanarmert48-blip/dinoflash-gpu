@@ -1,0 +1,13 @@
+{
+ "id": "trex_teeth",
+ "seconds": 836,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 321,
+  "id": "trex_teeth",
+  "prompt": "Close-up of the open jaws of a Tyrannosaurus rex with a massive deep heavy skull, thick banana-sized teeth, forward-facing eyes, tiny two-fingered arms, powerful thick legs, scaly textured skin showing thick conical teeth, saliva, dramatic side light, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

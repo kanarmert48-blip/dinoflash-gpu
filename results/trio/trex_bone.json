@@ -1,0 +1,13 @@
+{
+ "id": "trex_bone",
+ "seconds": 709,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 323,
+  "id": "trex_bone",
+  "prompt": "A large dinosaur bone fragment with deep crushing bite damage lying in dark soil, macro, dramatic side light, shallow depth of field. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

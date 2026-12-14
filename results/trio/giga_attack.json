@@ -1,0 +1,13 @@
+{
+ "id": "giga_attack",
+ "seconds": 1342,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 313,
+  "id": "giga_attack",
+  "prompt": "a Giganotosaurus with a long low narrow skull, bony ridge above the eyes, thin blade-like serrated teeth, short arms, long muscular tail, grey-brown scaly hide biting the flank of a huge long-necked titanosaur sauropod, dust and motion, dramatic dusk light, anatomically accurate. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

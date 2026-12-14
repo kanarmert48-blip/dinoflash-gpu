@@ -1,0 +1,13 @@
+{
+ "id": "dig",
+ "seconds": 691,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 315,
+  "id": "dig",
+  "prompt": "Paleontologists in hats carefully excavating a large fossil bone in a Patagonian red badlands desert, brushes and plaster jackets, blue sky, documentary photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}

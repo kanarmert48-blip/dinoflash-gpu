@@ -1,0 +1,13 @@
+{
+ "id": "spino_land",
+ "seconds": 731,
+ "cfg": {
+  "w": 1024,
+  "h": 576,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 331,
+  "id": "spino_land",
+  "prompt": "Moroccan river with mangroves and muddy banks at sunrise, orange sky reflecting on water, no animals, cinematic landscape photograph. Ultra realistic wildlife documentary photograph, wide cinematic 16:9 landscape frame, sharp focus, natural light, fine skin texture, no text, no watermark, no skeleton."
+ }
+}
